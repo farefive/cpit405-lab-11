@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!-- Student name: Fares Alhazmy | Student ID: 2335994 -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 11: Ajax</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <h1>Lab 11: Ajax (DOM, XML, JSON, PHP)</h1>
+    <p>Open the console (F12) to see each response.</p>
+
+    <p>
+        <button type="button" id="xhr-button">GET JSON (XMLHttpRequest)</button>
+        <button type="button" id="fetch-button">GET XML (fetch with promises)</button>
+    </p>
+
+    <form id="add-form">
+        <label>Name <input type="text" name="name" maxlength="50" required></label>
+        <label>Total <input type="number" name="total" min="0" max="1000" step="any" required></label>
+        <button type="submit">POST (fetch with async/await)</button>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <table>
+        <thead>
+            <tr><th>Name</th><th>Total</th></tr>
+        </thead>
+        <tbody id="students"></tbody>
+    </table>
+
+    <p><a href="2335994_fares-cpit405-lab-assignment3/">Homework: stoX with Ajax</a></p>
+</body>
+</html>

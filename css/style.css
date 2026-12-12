@@ -1,0 +1,6 @@
+/* Student name: Fares Alhazmy | Student ID: 2335994 */
+body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+form label { margin-right: 0.8rem; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #999; padding: 0.3rem 1rem; text-align: left; }
+.error { color: #b00020; }
